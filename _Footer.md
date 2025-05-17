@@ -1,1 +1,1 @@
-> Text that is a quote
+> For any questions or bugs please make a pull request!
